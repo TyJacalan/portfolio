@@ -27,7 +27,7 @@ const Projects = () => {
         <GrowingLine variant="top" />
 
         <div className="relative col-span-8 row-span-7 overflow-hidden">
-          <ProjectItem project={projectsData.avionfi}>
+          <ProjectItem project={projectsData.runnersverdict}>
             <motion.div
               initial={{ opacity: 0, translateY: "25%" }}
               whileInView={{ opacity: 1, translateY: 0 }}
@@ -35,11 +35,11 @@ const Projects = () => {
               className="relative flex h-full w-full justify-center"
             >
               <Image
-                src={projectsData.avionfi.thumbnail}
-                alt={projectsData.avionfi.title}
+                src={projectsData.runnersverdict.thumbnail}
+                alt={projectsData.runnersverdict.title}
                 height={360}
                 width={500}
-                className="object-cover hover:scale-105 transition-transform"
+                className="object-cover hover:cursor-pointer hover:scale-105 transition-transform"
               />
             </motion.div>
           </ProjectItem>
@@ -48,7 +48,7 @@ const Projects = () => {
         </div>
 
         <div className="relative col-span-4 row-span-4 overflow-hidden">
-          <ProjectItem project={projectsData.skillsetgo}>
+          <ProjectItem project={projectsData.eightybeforesixty}>
             <motion.div
               initial={{ opacity: 0, translateY: "-25%" }}
               whileInView={{ opacity: 1, translateY: 0 }}
@@ -56,18 +56,18 @@ const Projects = () => {
               className="flex h-full w-full items-center rounded-md overflow-hidden"
             >
               <Image
-                src={projectsData.skillsetgo.thumbnail}
-                alt={projectsData.skillsetgo.title}
+                src={projectsData.eightybeforesixty.thumbnail}
+                alt={projectsData.eightybeforesixty.title}
                 height={360}
                 width={500}
-                className="object-cover hover:scale-105 transition-transform"
+                className="object-cover hover:cursor-pointer hover:scale-105 transition-transform"
               />
             </motion.div>
           </ProjectItem>
         </div>
 
         <div className="relative col-span-4 row-span-8 overflow-hidden">
-          <ProjectItem project={projectsData.rooms}>
+          <ProjectItem project={projectsData.raceresults}>
             <motion.div
               initial={{ opacity: 0, translateY: "25%" }}
               whileInView={{ opacity: 1, translateY: 0 }}
@@ -75,11 +75,11 @@ const Projects = () => {
               className="flex h-full w-full items-center rounded-md overflow-hidden"
             >
               <Image
-                src={projectsData.rooms.thumbnail}
-                alt={projectsData.rooms.title}
+                src={projectsData.raceresults.thumbnail}
+                alt={projectsData.raceresults.title}
                 height={360}
                 width={500}
-                className="absolute bottom-0 lg:-bottom-[20%] xl:-bottom-[40%] 2xl:-bottom-[65%] object-cover hover:scale-105 transition-transform"
+                className="absolute bottom-0 lg:-bottom-[20%] xl:-bottom-[40%] 2xl:-bottom-[65%] object-cover hover:cursor-pointer hover:scale-105 transition-transform"
               />
             </motion.div>
           </ProjectItem>
@@ -99,7 +99,7 @@ const Projects = () => {
                 alt={projectsData.cebuasap.title}
                 height={360}
                 width={500}
-                className="object-cover hover:scale-105 transition-transform"
+                className="object-cover hover:cursor-pointer hover:scale-105 transition-transform"
               />
             </motion.div>
           </ProjectItem>
@@ -119,7 +119,7 @@ const Projects = () => {
                 alt={projectsData.erp.title}
                 height={360}
                 width={500}
-                className="object-cover hover:scale-105 transition-transform"
+                className="object-cover hover:cursor-pointer hover:scale-105 transition-transform"
               />
             </motion.div>
           </ProjectItem>
