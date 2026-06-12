@@ -7,16 +7,18 @@ import { motion } from "framer-motion";
 
 import { GrowingLine } from "@/components/Common";
 import {
-  DailyTechnologies,
   GeospatialInformation,
   Navbar,
   Technologies,
-  Services,
   Socials,
 } from "@/components";
 
-import FadeIn from "@/components/Animations/FadeIn";
-import FadeInLetters from "@/components/Animations/FadeInLetters";
+import { 
+  DescriptionSection,
+  DetailsSection,
+  NameSection,
+  ServicesSection,
+} from "@/components/Sections";
 
 const Hero = () => {
   const serviceDescriptions = {
@@ -34,7 +36,7 @@ const Hero = () => {
   return (
     <section
       id="hero"
-      className="container h-screen min-w-[750px] flex items-center md:justify-center px-2 text-tertiary"
+      className="container h-screen min-w-[750px] hidden md:flex items-center md:justify-center px-2 text-tertiary"
     >
       <div className="relative h-[95%] w-full grid grid-cols-12 grid-rows-12">
         <GrowingLine variant="top" />
@@ -91,96 +93,3 @@ const Hero = () => {
 };
 
 export default Hero;
-
-const NameSection = () => {
-  return (
-    <div className="absolute bottom-5 left-5 w-full flex flex-row gap-8">
-      <FadeInLetters
-        className="font-thin text-7xl md:text-8xl xl:text-9xl"
-        direction="top"
-        distance={400}
-      >
-        Ty
-      </FadeInLetters>
-      <FadeInLetters
-        className="font-thin text-7xl md:text-8xl xl:text-9xl"
-        direction="left"
-        distance={500}
-      >
-        Jacalan
-      </FadeInLetters>
-    </div>
-  );
-};
-
-const DescriptionSection = () => {
-  return (
-    <motion.div
-      initial={{ opacity: 0, translateY: "-25%" }}
-      whileInView={{ opacity: 1, translateY: 0 }}
-      transition={{
-        delay: 0.4,
-        ease: "easeInOut",
-      }}
-      className="absolute top-5 right-5 w-[40%] flex flex-col gap-4"
-    >
-      <p className="text-sm">
-        I craft premium, tailor-made, and secure websites for businesses and
-        entrepreneurs designed to convert clients, boost revenue, and stand-out
-        in an ever-competing market.
-      </p>
-    </motion.div>
-  );
-};
-
-const ServicesSection = () => {
-  return (
-    <motion.div
-      initial={{ opacity: 0 }}
-      whileInView={{ opacity: 1 }}
-      transition={{ delay: 0.8, duration: 0.4 }}
-      className="h-fit w-full flex flex-col"
-    >
-      <Services />
-    </motion.div>
-  );
-};
-
-const DetailsSection = () => {
-  return (
-    <motion.div
-      initial={{ opacity: 0 }}
-      whileInView={{ opacity: 1 }}
-      transition={{ delay: 0.2, duration: 0.4 }}
-      className="h-fit w-full flex flex-row items-center justify-start gap-1 border border-secondary px-2 overflow-hidden"
-    >
-      <FadeInLetters className="font-russo text-3xl xl:text-6xl uppercase">
-        SAY HELLO!
-      </FadeInLetters>
-      <div className="flex flex-col p-1 justify-center text-xs xl:text-sm">
-        <FadeInLetters className="font-roboto">
-          tyrone.jacalan@pm.me
-        </FadeInLetters>
-        <FadeInLetters className="font-bitcount">
-          &#43;63 &#40;976&#41; 204 2644
-        </FadeInLetters>
-      </div>
-      <div className="h-full flex flex-row items-center justify-center gap-1">
-        <div className="flex items-center justify-center h-full w-4 overflow-hidden">
-          <div className="rotate-270 font-bold">
-            <FadeInLetters direction="top" className="text-[0.35rem] xl:text-[0.5rem] uppercase">
-              DEVELOPING
-            </FadeInLetters>
-          </div>
-        </div>
-        <FadeInLetters className="font-russo text-4xl xl:text-7xl leading-0 uppercase">
-          SINCE
-        </FadeInLetters>
-        <div className="flex flex-col -space-y-3 mt-1 xl:mt-2 font-bitcount text-xl xl:text-4xl">
-          <FadeInLetters>20</FadeInLetters>
-          <FadeInLetters>24</FadeInLetters>
-        </div>
-      </div>
-    </motion.div>
-  );
-};
