@@ -1,5 +1,10 @@
-import Hero from "@/pages/portfolio/Hero";
-import Projects from "@/pages/portfolio/Projects";
+import Hero from "@/components/portfolio/Hero";
+import Projects from "@/components/portfolio/Projects";
+
+export const metadata = {
+  title: "Portfolio | Ty Jacalan",
+  description: "View my latest projects and work.",
+};
 
 export default function Home() {
   return (
