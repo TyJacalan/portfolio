@@ -12,6 +12,7 @@ import {
   Navbar,
   Technologies,
   Services,
+  Socials,
 } from "@/components";
 
 import FadeIn from "@/components/Animations/FadeIn";
@@ -61,32 +62,8 @@ const Hero = () => {
           <Navbar />
           <GrowingLine variant="right" />
         </div>
-        <div className="relative col-span-3 sm:col-span-2 row-span-6 h-full w-full flex justify-center">
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            transition={{
-              type: "tween",
-              duration: 1,
-              delay: 0.5,
-            }}
-            className="flex flex-col items-start justify-center sm:gap-2 md:gap-4 p-4 text-vertical"
-          >
-            <Link
-              href="https://github.com/TyJacalan"
-              target="_blank"
-              className="hover:tracking-wider hover:scale-105 transition-transform"
-            >
-              Github
-            </Link>
-            <Link
-              href="https://www.linkedin.com/in/ty-j-2772281a4/"
-              target="_blank"
-              className="hover:tracking-wider hover:scale-105 transition-transform"
-            >
-              LinkedIn
-            </Link>
-          </motion.div>
+        <div className="flex relative col-span-2 row-span-6 h-full w-full justify-center">
+          <Socials />
           <GrowingLine variant="right" delay={0.4} duration={0.2} />
         </div>
         <div className="relative col-span-12 row-span-1 h-full w-full flex items-center">
