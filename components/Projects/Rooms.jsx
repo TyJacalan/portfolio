@@ -35,7 +35,7 @@ const Rooms = () => {
               alt="Rooms"
               height={360}
               width={500}
-              className="object-cover hover:scale-105 transition-transform"
+              className="absolute bottom-0 lg:-bottom-[20%] xl:-bottom-[40%] 2xl:-bottom-[65%] object-cover hover:scale-105 transition-transform"
             />
           </motion.div>
         </DialogTrigger>

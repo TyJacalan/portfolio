@@ -110,7 +110,7 @@ const SkillSetGo = () => {
                 </p>
               </div>
               <Separator />
-              <div class="mb-6">
+              <div className="mb-6">
                 SkillSetGo also includes user profile management, freelancer
                 service management, email notifications, ratings and reviews,
                 and a user role system. The full list of contributors for
