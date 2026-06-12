@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 
 const container = {
-  hidden: { },
+  hidden: {},
   show: {
     transition: {
       staggerChildren: 0.02,
@@ -30,11 +30,7 @@ const FadeInWords = ({ children }) => {
       className="inline-block"
     >
       {words.map((w, i) => (
-        <motion.span
-          key={i}
-          variants={word}
-          className="inline-block mr-1"
-        >
+        <motion.span key={i} variants={word} className="inline-block mr-1">
           {w}
         </motion.span>
       ))}
@@ -43,4 +39,3 @@ const FadeInWords = ({ children }) => {
 };
 
 export default FadeInWords;
-

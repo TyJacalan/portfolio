@@ -1,34 +1,39 @@
 import "./globals.css";
-import { Bitcount_Prop_Single, Libre_Franklin, Roboto, Russo_One } from "next/font/google";
+import {
+  Bitcount_Prop_Single,
+  Libre_Franklin,
+  Roboto,
+  Russo_One,
+} from "next/font/google";
 
 import { Footer } from "@/components";
 
 const libreFranklin = Libre_Franklin({
-	subsets: ["latin"],
+  subsets: ["latin"],
   display: "swap",
-  variable: "--font-libre-franklin"
+  variable: "--font-libre-franklin",
 });
 
-const roboto = Roboto({ 
-	subsets: ["latin"],
+const roboto = Roboto({
+  subsets: ["latin"],
   display: "swap",
-  variable: "--font-roboto"
+  variable: "--font-roboto",
 });
 
-const bitcount = Bitcount_Prop_Single({ 
-	subsets: ["latin"],
+const bitcount = Bitcount_Prop_Single({
+  subsets: ["latin"],
   display: "swap",
-  variable: "--font-bitcount"
+  variable: "--font-bitcount",
+  fallback: ["monospace"],
+  adjustFontFallback: false,
 });
 
 const russo = Russo_One({
   subsets: ["latin"],
   weight: "400",
   display: "swap",
-  variable: "--font-russo"
+  variable: "--font-russo",
 });
-
-
 
 export const metadata = {
   title: "Ty Jacalan | Developer",
@@ -37,9 +42,9 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className="bg-linear-to-b from-primary to-accent">
       <body
-        className={`${libreFranklin.variable} ${bitcount.variable} ${roboto.variable} h-full max-w-screen overflow-x-hidden text-tertiary bg-linear-to-b from-primary to-accent`}
+        className={`${libreFranklin.variable} ${bitcount.variable} ${roboto.variable} h-full max-w-screen overflow-x-hidden text-tertiary`}
       >
         {children}
         <Footer />

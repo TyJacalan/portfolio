@@ -9,7 +9,7 @@ const FadeInFromYAxis = ({ direction = "top", children }) => {
     <motion.div
       initial={{
         opacity: 0,
-        translateY: `${direction === 'top' ? '-50%' : '50%'}`,
+        translateY: `${direction === "top" ? "-50%" : "50%"}`,
       }}
       whileInView={{
         opacity: 1,

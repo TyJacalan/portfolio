@@ -32,7 +32,12 @@ const createLetterVariant = (direction = "right", distance) => {
   };
 };
 
-const FadeInLetters = ({ className = "", direction = "right", distance = 20, children }) => {
+const FadeInLetters = ({
+  className = "",
+  direction = "right",
+  distance = 20,
+  children,
+}) => {
   const letterVariant = createLetterVariant(direction, distance);
 
   return (
@@ -40,15 +45,18 @@ const FadeInLetters = ({ className = "", direction = "right", distance = 20, chi
       {React.Children.map(children, (child) =>
         typeof child === "string"
           ? child.split("").map((char, index) => (
-              <motion.span key={index} variants={letterVariant} className={className}>
+              <motion.span
+                key={index}
+                variants={letterVariant}
+                className={className}
+              >
                 {char === " " ? "\u00A0" : char}
               </motion.span>
             ))
-          : child
+          : child,
       )}
     </motion.div>
   );
 };
 
 export default FadeInLetters;
-

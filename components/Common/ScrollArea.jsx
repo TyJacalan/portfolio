@@ -12,11 +12,9 @@ const ScrollArea = React.forwardRef(
       className={cn("relative overflow-hidden p-6", className)}
       {...props}
     >
-      <ScrollAreaPrimitive.Viewport className="h-full w-full rounded-[inherit]">
+      <ScrollAreaPrimitive.Viewport className="h-full w-full rounded-[inherit] scrollbar-none">
         {children}
       </ScrollAreaPrimitive.Viewport>
-      <ScrollBar />
-      <ScrollAreaPrimitive.Corner />
     </ScrollAreaPrimitive.Root>
   ),
 );
