@@ -5,13 +5,9 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 
 import { GrowingLine } from "@/components/Common";
-import {
-  Navbar,
-  Technologies,
-  Socials,
-} from "@/components";
+import { Navbar, Technologies, Socials } from "@/components";
 
-import { 
+import {
   DescriptionSection,
   DetailsSection,
   NameSection,
@@ -69,7 +65,7 @@ const MobileHero = () => {
         <GrowingLine variant="bottom" delay={0.4} duration={1} />
       </div>
     </section>
-  )
-}
+  );
+};
 
 export default MobileHero;

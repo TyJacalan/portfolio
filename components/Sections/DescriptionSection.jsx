@@ -20,5 +20,4 @@ const DescriptionSection = () => {
   );
 };
 
-
 export default DescriptionSection;

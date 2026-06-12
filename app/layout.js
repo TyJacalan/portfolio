@@ -1,36 +1,39 @@
 import "./globals.css";
-import { Bitcount_Prop_Single, Libre_Franklin, Roboto, Russo_One } from "next/font/google";
+import {
+  Bitcount_Prop_Single,
+  Libre_Franklin,
+  Roboto,
+  Russo_One,
+} from "next/font/google";
 
 import { Footer } from "@/components";
 
 const libreFranklin = Libre_Franklin({
-	subsets: ["latin"],
+  subsets: ["latin"],
   display: "swap",
-  variable: "--font-libre-franklin"
+  variable: "--font-libre-franklin",
 });
 
-const roboto = Roboto({ 
-	subsets: ["latin"],
+const roboto = Roboto({
+  subsets: ["latin"],
   display: "swap",
-  variable: "--font-roboto"
+  variable: "--font-roboto",
 });
 
-const bitcount = Bitcount_Prop_Single({ 
-	subsets: ["latin"],
+const bitcount = Bitcount_Prop_Single({
+  subsets: ["latin"],
   display: "swap",
   variable: "--font-bitcount",
   fallback: ["monospace"],
-  adjustFontFallback: false
+  adjustFontFallback: false,
 });
 
 const russo = Russo_One({
   subsets: ["latin"],
   weight: "400",
   display: "swap",
-  variable: "--font-russo"
+  variable: "--font-russo",
 });
-
-
 
 export const metadata = {
   title: "Ty Jacalan | Developer",

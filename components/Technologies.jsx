@@ -116,10 +116,17 @@ const Technologies = () => {
       className="flex flex-col justify-center gap-8 h-full w-full px-4 overflow-hidden"
     >
       {rows.map((row, rowIndex) => (
-        <ul 
-          key={rowIndex} 
+        <ul
+          key={rowIndex}
           className="relative text-lg md:text-2xl lg:text-4xl"
-          style={itemsPerRow === 8 ? { width: `calc(${dynamicXPosition * (row.length - 1)}px + 1em)`, margin: "0 auto" } : {}}
+          style={
+            itemsPerRow === 8
+              ? {
+                  width: `calc(${dynamicXPosition * (row.length - 1)}px + 1em)`,
+                  margin: "0 auto",
+                }
+              : {}
+          }
         >
           {row.map((item, colIndex) => {
             const index = rowIndex * itemsPerRow + colIndex;

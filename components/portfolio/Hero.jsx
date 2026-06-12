@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { GrowingLine } from "@/components/Common";
-import { DailyTechnologies, Technologies } from "@/components"
+import { DailyTechnologies, Technologies } from "@/components";
 
 const Hero = () => {
   return (

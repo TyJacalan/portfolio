@@ -3,10 +3,7 @@
 import { motion } from "framer-motion";
 
 import { GrowingLine } from "@/components/Common";
-import {
-  GeospatialInformation,
-  Services,
-} from "@/components";
+import { GeospatialInformation, Services } from "@/components";
 
 import { ServicesSection } from "@/components/Sections";
 
@@ -41,7 +38,7 @@ const MobileServices = () => {
         <GrowingLine variant="bottom" />
       </div>
     </section>
-  )
-}
+  );
+};
 
 export default MobileServices;

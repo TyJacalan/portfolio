@@ -23,7 +23,10 @@ const DetailsSection = () => {
       <div className="h-full flex flex-row items-center justify-center gap-1">
         <div className="flex items-center justify-center h-full w-4 overflow-hidden">
           <div className="rotate-270 font-bold">
-            <FadeInLetters direction="top" className="text-[0.35rem] xl:text-[0.5rem] uppercase">
+            <FadeInLetters
+              direction="top"
+              className="text-[0.35rem] xl:text-[0.5rem] uppercase"
+            >
               DEVELOPING
             </FadeInLetters>
           </div>

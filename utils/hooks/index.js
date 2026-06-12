@@ -1,1 +1,1 @@
-export useBreakpointMultiplier from "./useBreakpointMultiplier";
+export { default as useBreakpointMultiplier } from "./useBreakpointMultiplier";

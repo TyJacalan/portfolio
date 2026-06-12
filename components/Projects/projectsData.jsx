@@ -94,11 +94,11 @@ export const projectsData = {
           blog from Wordpress. The client was a non-tech savvy frequent flier
           managing several businesses. With this profile, I chose to build the
           platform with ease of use as the main priority; hence why I chose
-          Payload CMS with the intention of "not reinventing the wheel" and
-          having a ready-made solution to the content management system. A key
-          feature of this project is the world map that highlights the current
-          travel destinations of the client and links to the corresponding blog
-          post.
+          Payload CMS with the intention of &quot;not reinventing the
+          wheel&quot; and having a ready-made solution to the content management
+          system. A key feature of this project is the world map that highlights
+          the current travel destinations of the client and links to the
+          corresponding blog post.
         </p>
       </>
     ),

@@ -16,9 +16,7 @@ import { FaGithub } from "react-icons/fa";
 const ProjectItem = ({ project, children }) => {
   return (
     <Dialog>
-      <DialogTrigger className="h-full w-full">
-        {children}
-      </DialogTrigger>
+      <DialogTrigger className="h-full w-full">{children}</DialogTrigger>
       <DialogContent>
         <DialogTitle>{project.title}</DialogTitle>
         <DialogDescription>
@@ -41,11 +39,9 @@ const ProjectItem = ({ project, children }) => {
                 )}
               </div>
             )}
-            
+
             {project.description && (
-              <div className="text-muted">
-                {project.description}
-              </div>
+              <div className="text-muted">{project.description}</div>
             )}
 
             {project.technologies && (
@@ -79,9 +75,7 @@ const ProjectItem = ({ project, children }) => {
             {project.footer && (
               <>
                 <Separator />
-                <div className="mb-6">
-                  {project.footer}
-                </div>
+                <div className="mb-6">{project.footer}</div>
               </>
             )}
           </div>

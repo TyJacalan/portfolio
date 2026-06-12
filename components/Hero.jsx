@@ -13,7 +13,7 @@ import {
   Socials,
 } from "@/components";
 
-import { 
+import {
   DescriptionSection,
   DetailsSection,
   NameSection,

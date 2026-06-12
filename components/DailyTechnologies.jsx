@@ -11,7 +11,7 @@ const fileTypes = [
   ".html",
   ".js",
   ".jsx",
-  ".sql"
+  ".sql",
 ];
 
 const DailyTechnologies = () => {

@@ -3,7 +3,8 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 
 const Navbar = () => {
-  const textClassName = "absolute bottom-20 md:top-5 h-fit w-fit flex justify-center hover:translate-x-1 transition-all duration-300 bg-primary left-0 right-0 mx-auto";
+  const textClassName =
+    "absolute bottom-20 md:top-5 h-fit w-fit flex justify-center hover:translate-x-1 transition-all duration-300 bg-primary left-0 right-0 mx-auto";
 
   return (
     <div className="relative h-full w-full font-bitcount">
