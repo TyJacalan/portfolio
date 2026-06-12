@@ -1,16 +1,12 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 import { GrowingLine } from "@/components/Common";
-
-import AvionFi from "@/components/Projects/AvionFi";
-import SkillSetGo from "@/components/Projects/SkillSetGo";
-import Rooms from "@/components/Projects/Rooms";
-import CebuAsap from "@/components/Projects/CebuAsap";
-import Erp from "@/components/Projects/Erp";
+import ProjectItem from "@/components/Projects/ProjectItem";
+import { projectsData } from "@/components/Projects/projectsData";
 
 const Projects = () => {
   return (
@@ -29,26 +25,107 @@ const Projects = () => {
       </motion.div>
       <div className="relative h-[70%] w-full grid grid-cols-12 grid-rows-12">
         <GrowingLine variant="top" />
+
         <div className="relative col-span-8 row-span-7 overflow-hidden">
-          <AvionFi />
+          <ProjectItem project={projectsData.avionfi}>
+            <motion.div
+              initial={{ opacity: 0, translateY: "25%" }}
+              whileInView={{ opacity: 1, translateY: 0 }}
+              transition={{ delay: 2.2, duration: 0.8, ease: "easeInOut" }}
+              className="relative flex h-full w-full justify-center"
+            >
+              <Image
+                src={projectsData.avionfi.thumbnail}
+                alt={projectsData.avionfi.title}
+                height={360}
+                width={500}
+                className="object-cover hover:scale-105 transition-transform"
+              />
+            </motion.div>
+          </ProjectItem>
           <GrowingLine variant="right" delay={0.8} duration={1.4} />
           <GrowingLine variant="bottom" delay={0.4} duration={1.8} />
         </div>
+
         <div className="relative col-span-4 row-span-4 overflow-hidden">
-          <SkillSetGo />
+          <ProjectItem project={projectsData.skillsetgo}>
+            <motion.div
+              initial={{ opacity: 0, translateY: "-25%" }}
+              whileInView={{ opacity: 1, translateY: 0 }}
+              transition={{ delay: 2.2, duration: 0.8, ease: "easeInOut" }}
+              className="flex h-full w-full items-center rounded-md overflow-hidden"
+            >
+              <Image
+                src={projectsData.skillsetgo.thumbnail}
+                alt={projectsData.skillsetgo.title}
+                height={360}
+                width={500}
+                className="object-cover hover:scale-105 transition-transform"
+              />
+            </motion.div>
+          </ProjectItem>
         </div>
+
         <div className="relative col-span-4 row-span-8 overflow-hidden">
-          <Rooms />
+          <ProjectItem project={projectsData.rooms}>
+            <motion.div
+              initial={{ opacity: 0, translateY: "25%" }}
+              whileInView={{ opacity: 1, translateY: 0 }}
+              transition={{ delay: 2.2, duration: 0.8, ease: "easeInOut" }}
+              className="flex h-full w-full items-center rounded-md overflow-hidden"
+            >
+              <Image
+                src={projectsData.rooms.thumbnail}
+                alt={projectsData.rooms.title}
+                height={360}
+                width={500}
+                className="absolute bottom-0 lg:-bottom-[20%] xl:-bottom-[40%] 2xl:-bottom-[65%] object-cover hover:scale-105 transition-transform"
+              />
+            </motion.div>
+          </ProjectItem>
           <GrowingLine variant="top" delay={1.2} duration={0.8} />
         </div>
+
         <div className="relative col-span-4 row-span-5 overflow-hidden">
-          <CebuAsap />
+          <ProjectItem project={projectsData.cebuasap}>
+            <motion.div
+              initial={{ opacity: 0, translateX: "-25%" }}
+              whileInView={{ opacity: 1, translateX: 0 }}
+              transition={{ delay: 2.2, duration: 0.8, ease: "easeInOut" }}
+              className="flex h-full w-full items-center rounded-md overflow-hidden"
+            >
+              <Image
+                src={projectsData.cebuasap.thumbnail}
+                alt={projectsData.cebuasap.title}
+                height={360}
+                width={500}
+                className="object-cover hover:scale-105 transition-transform"
+              />
+            </motion.div>
+          </ProjectItem>
           <GrowingLine variant="right" delay={1.2} duration={1.8} />
         </div>
+
         <div className="relative col-span-4 row-span-5 overflow-hidden">
-          <Erp />
+          <ProjectItem project={projectsData.erp}>
+            <motion.div
+              initial={{ opacity: 0, translateY: "25%" }}
+              whileInView={{ opacity: 1, translateY: 0 }}
+              transition={{ delay: 2.2, duration: 0.8, ease: "easeInOut" }}
+              className="flex h-full w-full items-center rounded-md overflow-hidden"
+            >
+              <Image
+                src={projectsData.erp.thumbnail}
+                alt={projectsData.erp.title}
+                height={360}
+                width={500}
+                className="object-cover hover:scale-105 transition-transform"
+              />
+            </motion.div>
+          </ProjectItem>
           <GrowingLine variant="right" delay={2} duration={1} />
         </div>
+
         <GrowingLine variant="left" />
         <GrowingLine variant="right" delay={1.2} duration={1.8} />
         <GrowingLine variant="bottom" delay={1.2} duration={1.8} />
