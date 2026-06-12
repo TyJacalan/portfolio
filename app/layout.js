@@ -39,9 +39,9 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className="bg-linear-to-b from-primary to-accent">
       <body
-        className={`${libreFranklin.variable} ${bitcount.variable} ${roboto.variable} h-full max-w-screen overflow-x-hidden text-tertiary bg-linear-to-b from-primary to-accent`}
+        className={`${libreFranklin.variable} ${bitcount.variable} ${roboto.variable} h-full max-w-screen overflow-x-hidden text-tertiary`}
       >
         {children}
         <Footer />
