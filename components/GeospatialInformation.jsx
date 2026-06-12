@@ -30,7 +30,7 @@ const GeospatialInformation = () => {
         <p>Cebu City</p>
         <p>Philippines</p>
       </div>
-      <div className="z-0 lg:w-64 xl:w-96 font-russo font-bold text-6xl md:text-7xl lg:8xl xl:text-9xl text-outline break-all overflow-hidden text-primary opacity-50">
+      <div className="z-0 w-full font-russo font-bold text-6xl md:text-7xl lg:8xl xl:text-9xl text-outline break-all overflow-hidden text-primary opacity-50">
         <Clock />
       </div>
     </motion.div>

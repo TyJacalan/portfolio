@@ -6,10 +6,8 @@ import { motion } from "framer-motion";
 
 import { GrowingLine } from "@/components/Common";
 import {
-  GeospatialInformation,
   Navbar,
   Technologies,
-  Services,
   Socials,
 } from "@/components";
 

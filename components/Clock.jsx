@@ -3,23 +3,17 @@
 import { useState, useEffect } from "react";
 
 export default function Clock() {
-  const [time, setTime] = useState("");
+  const [time, setTime] = useState({ hours: "--", minutes: "--", amPm: "--" });
 
   useEffect(() => {
     const update = () => {
       const now = new Date();
 
-      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+      const hours = String(now.getHours()).padStart(2, "0");
+      const minutes = String(now.getMinutes()).padStart(2, "0");
+      const amPm = now.getHours() >= 12 ? "PM" : "AM";
 
-      const formatter = new Intl.DateTimeFormat([], {
-        hour: "2-digit",
-        minute: "2-digit",
-        timeZone: tz,
-      });
-
-      const formatted = formatter.format(now).replace(":", "");
-
-      setTime(formatted);
+      setTime({ hours, minutes, amPm });
     };
 
     update();
@@ -27,6 +21,12 @@ export default function Clock() {
     return () => clearInterval(interval);
   }, []);
 
-  return <span>{time}</span>;
+  return (
+    <div className="flex flex-col items-center leading-none">
+      <span className="h-fit">{time.hours}</span>
+      <span className="h-fit">{time.minutes}</span>
+      <span className="h-fit">{time.amPm}</span>
+    </div>
+  );
 }
 
