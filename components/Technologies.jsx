@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 import { RiNextjsLine } from "react-icons/ri";
 import {
-  SiCss3,
+  SiCss,
   SiDigitalocean,
   SiGit,
   SiHtml5,
@@ -53,7 +53,7 @@ const technologyItems = [
   },
   {
     name: "CSS3",
-    logo: <SiCss3 />,
+    logo: <SiCss />,
   },
   {
     name: "Tailwind CSS",
