@@ -1,6 +1,7 @@
 import Hero from "@/components/Hero";
 import MobileHero from "@/components/MobileHero";
 import MobileServices from "@/components/MobileServices";
+import Projects from "@/components/portfolio/Projects";
 
 export default function Home() {
   return (
@@ -8,6 +9,7 @@ export default function Home() {
       <Hero />
       <MobileHero />
       <MobileServices />
+      <Projects />
     </main>
   );
 }
