@@ -18,7 +18,9 @@ const roboto = Roboto({
 const bitcount = Bitcount_Prop_Single({ 
 	subsets: ["latin"],
   display: "swap",
-  variable: "--font-bitcount"
+  variable: "--font-bitcount",
+  fallback: ["monospace"],
+  adjustFontFallback: false
 });
 
 const russo = Russo_One({
